@@ -49,7 +49,7 @@
 
 ### Resources
 - [[Chingu Handbook Voyage Section](https://github.com/chingu-voyages/Handbook/blob/main/docs/guides/voyage/voyage.md)](Chingu-Resources)
-- [(Chingu Git Workflow)] (https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) (Git Workflow)
+- [(Chingu Git Workflow)](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md)] (Git Workflow)
 
 ## Team Working Agreement
 
