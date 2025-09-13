@@ -24,10 +24,10 @@
 **Next Meeting:** Monday, September 8, 2025 at 11:00 AM GMT-4 / 10:00 AM GMT-5
 
 ## Quick Links
-- [[GitHub Repository](https://claude.ai/chat/link-to-your-repo)](link-to-your-repo)
-- [[Live Demo](https://claude.ai/chat/link-when-available)](link-when-available)
-- [[Project Management Board](https://claude.ai/chat/link-if-using-github-projects)](link-if-using-github-projects)
-- [[Discord Team Channel](https://claude.ai/chat/link-to-discord)](link-to-discord)
+- [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development?tab=readme-ov-file)]
+- [[Live Demo](https://)](link-when-available)
+- [[Project Management Board](https://github.com/orgs/chingu-voyages/projects/352)]
+- [[Discord Team Channel](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413187164573007974)]
 
 ## Meeting Schedule
 **Regular Team Meetings:** Mondays at 11:00 AM GMT-4 / 10:00 AM GMT-5  
@@ -48,7 +48,8 @@
 - [[Sprint Retrospectives](https://)](Retrospectives) *(coming soon)*
 
 ### Resources
-- [[Chingu Handbook References](https://)](Chingu-Resources)
+- [[Chingu Handbook Voyage Section](https://github.com/chingu-voyages/Handbook/blob/main/docs/guides/voyage/voyage.md)](Chingu-Resources)
+- [(Chingu Git Workflow)] (https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) (Git Workflow)
 
 ## Team Working Agreement
 
@@ -59,15 +60,20 @@
 
 ### Development Process
 - **Workflow:** Chingu recommended Git workflow
-- **Code Reviews:** [To be defined in Sprint 2]
+- **Code Reviews:** [Team reviews during daily meetings]
 - **Branch naming:** [To be defined in Sprint 2] 
 - **PR process:** [To be defined in Sprint 2]
 
 ### Definition of Done
-*To be established during Sprint 2 planning*
+**Project Level:** Meet all Chingu minimum requirements for voyage completion
+**Feature Level:** 
+- Code works on development branch
+- Reviewed by team during daily meetings
+- Meets story acceptance criteria
+- No breaking changes
 
 ## Voyage Progress
-**Completed Sprints:** 1 of 6  
+**Completed Sprints:** 2 of 6  
 **Current Sprint:** Sprint 2 - Product Backlog & Technical Setup  
 **Overall Status:** 🟡 In Progress (backlog alignment needed)
 
