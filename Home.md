@@ -35,26 +35,27 @@
 <h2>Documentation</h2>
 <h3>Sprint Planning</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Sprint-1-Kickoff-Sept-4-2025">Sprint 1 - Voyage Kickoff (Sept 4)</a></li>
-<li><a href="https://claude.ai/chat/Sprint-2-Planning-Sept-8-2025">Sprint 2 Planning (Sept 8)</a> <em>(upcoming)</em></li>
+<li><a href="">Sprint 1 - Voyage Kickoff (Sept 4)</a></li>
+<li><a href="">Sprint 2 Planning (Sept 8)</a> <em>(upcoming)</em></li>
 </ul>
 <h3>Meeting Notes</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Meeting-Notes">All Meeting Notes</a></li>
+<li><a href="">All Meeting Notes</a></li>
 </ul>
 <h3>Sprint Reviews</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Sprint-Reviews">Sprint Reviews</a> <em>(coming soon)</em></li>
+<li><a href="">Sprint Reviews</a> <em>(coming soon)</em></li>
 </ul>
 <h3>Retrospectives</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Retrospectives">Sprint Retrospectives</a> <em>(coming soon)</em></li>
+<li><a href="">Sprint Retrospectives</a> <em>(coming soon)</em></li>
 </ul>
 <h3>Resources</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Backlog-Ideas">Backlog Ideas</a></li>
-<li><a href="https://claude.ai/chat/Resources">Team Resources</a></li>
-<li><a href="https://claude.ai/chat/Chingu-Resources">Chingu Handbook References</a></li>
+<li><a href="">Backlog Ideas</a></li>
+<li><a href="">Team Resources</a></li>
+<li><a href="">Chingu Handbook References</a></li>
+<li><a href="https://github.com/chingu-voyages/voyage-project-pr-status">PR Status Board Requirements Repository</a></li>
 </ul>
 <h2>Team Working Agreement</h2>
 <h3>Communication</h3>
@@ -76,98 +77,14 @@
 
 Sprint | Dates | Goal | Status
 -- | -- | -- | --
-1 | Sept 4 - [End] | Team setup, tech decisions, initial backlog | 🟡 In Progress
-2 | [TBD] | [TBD] | ⏳ Upcoming
+1 | Sept 1 - Sept 5 | Team setup, tech decisions, initial backlog | 🟡 In Progress
+2 | Sept 8 | Sept 12 | ⏳ Upcoming
 3 | [TBD] | [TBD] | ⏳ Planned
 4 | [TBD] | [TBD] | ⏳ Planned
 5 | [TBD] | [TBD] | ⏳ Planned
 6 | [TBD] | [TBD] | ⏳ Planned
 
-
-<hr>
-<p><strong>Last Updated:</strong> September 4, 2025<br>
-<strong>Next Update:</strong> After Sprint 2 Planning Meeting</p></body></html># Team [Your Team Name] - Chingu Voyage [Tier 1]
-
-## Team Members
-- **Abdullah** - [@abdullah-github] - Developer
-- **Cat** - [@cat-github] - Developer  
-- **Nikoo** - [@nikoo-github] - Developer
-- **Gursimran** - [@gursimran-github] - Developer
-
-## Project Overview
-**Project:** [Your project name/description]  
-**Tier:** Tier 1 (Solo Project Conversion to Team Project)  
-**Timeline:** September 4, 2025 - [End Date]  
-**Team Commitment:** 15-20 hours per week per member
-
-## Tech Stack
-- **Frontend:** React, Vite, React Router, Tailwind CSS
-- **Languages:** JavaScript, HTML
-- **Version Control:** Git (Chingu recommended workflow)
-- **Communication:** Discord
-
-## Current Sprint: Sprint 1 of 6
-**Sprint Dates:** September 4 - [End Date]  
-**Focus:** Project setup, team alignment, and initial backlog creation  
-**Next Meeting:** Monday, September 8, 2025 at 11:00 AM GMT-4 / 10:00 AM GMT-5
-
-## Quick Links
-- [[GitHub Repository](https://claude.ai/chat/link-to-your-repo)](link-to-your-repo)
-- [[Live Demo](https://claude.ai/chat/link-when-available)](link-when-available)
-- [[Project Management Board](https://claude.ai/chat/link-if-using-github-projects)](link-if-using-github-projects)
-- [[Discord Team Channel](https://claude.ai/chat/link-to-discord)](link-to-discord)
-
-## Meeting Schedule
-**Regular Team Meetings:** Mondays at 11:00 AM GMT-4 / 10:00 AM GMT-5  
-**Daily Standups:** Posted in Discord Daily Standup section
-
-## Documentation
-### Sprint Planning
-- [[Sprint 1 - Voyage Kickoff (Sept 4)](https://claude.ai/chat/Sprint-1-Kickoff-Sept-4-2025)](Sprint-1-Kickoff-Sept-4-2025)
-- [[Sprint 2 Planning (Sept 8)](https://claude.ai/chat/Sprint-2-Planning-Sept-8-2025)](Sprint-2-Planning-Sept-8-2025) *(upcoming)*
-
-### Meeting Notes
-- [[All Meeting Notes](https://claude.ai/chat/Meeting-Notes)](Meeting-Notes)
-
-### [Sprint Reviews](https://claude.ai/chat/Sprint-Reviews)
-- [Sprint Reviews](Sprint-Reviews) *(coming soon)*
-
-### Retrospectives  
-- [[Sprint Retrospectives](https://claude.ai/chat/Retrospectives)](Retrospectives) *(coming soon)*
-
-### Resources
-- [[Backlog Ideas](https://claude.ai/chat/Backlog-Ideas)](Backlog-Ideas)
-- [[Team Resources](https://claude.ai/chat/Resources)](Resources)
-- [[Chingu Handbook References](https://claude.ai/chat/Chingu-Resources)](Chingu-Resources)
-
-## Team Working Agreement
-
-### Communication
-- **Availability updates:** Post in Discord Team Info section if unavailable or running late
-- **Daily updates:** Use Discord Daily Standup section for quick status updates
-- **Deeper discussions:** Use scheduled team meetings
-
-### Development Process
-- **Workflow:** Chingu recommended Git workflow
-- **Code Reviews:** [To be defined in Sprint 2]
-- **Branch naming:** [To be defined in Sprint 2] 
-- **PR process:** [To be defined in Sprint 2]
-
-### Definition of Done
-*To be established during Sprint 2 planning*
-
-## Sprint Progress Overview
-
-| Sprint | Dates | Goal | Status |
-|--------|-------|------|--------|
-| 1 | Sept 4 - [End] | Team setup, tech decisions, initial backlog | 🟡 In Progress |
-| 2 | [TBD] | [TBD] | ⏳ Upcoming |
-| 3 | [TBD] | [TBD] | ⏳ Planned |
-| 4 | [TBD] | [TBD] | ⏳ Planned |
-| 5 | [TBD] | [TBD] | ⏳ Planned |
-| 6 | [TBD] | [TBD] | ⏳ Planned |
-
 ---
 
-**Last Updated:** September 4, 2025  
+**Last Updated:** September 13, 2025  
 **Next Update:** After Sprint 2 Planning Meeting
