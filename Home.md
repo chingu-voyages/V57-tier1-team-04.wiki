@@ -1,10 +1,10 @@
 # Team 04 - Chingu Voyage [Tier 1]
 
 ## Team Members
-- **Abdullah** - [@abdullah-github] - Developer
-- **Cat** - [@cat-github] - Developer  
-- **Nikoo** - [@nikoo-github] - Developer
-- **Gursimran** - [@gursimran-github] - Developer
+- **Abdullah** - [@corduk-github] - Developer
+- **Cat** - [@CatYoung018-github] - Developer  
+- **Nikoo** - [@NikooNasprooya-github] - Developer
+- **Gursimran** - [@Gursimranb127-github] - Developer
 
 ## Project Overview
 **Project:** [Your project name/description]  
