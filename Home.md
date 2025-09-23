@@ -24,7 +24,7 @@
 **Status:** Building on successful Sprint 3 API and component integration
 
 ## Quick Links
-- [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)
+- [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)]
 - [[Live Demo](https://claude.ai/chat/link-when-available)](link-when-available)
 - [[Project Management Board](https://github.com/orgs/chingu-voyages/projects/352)]
 - [[Discord Team Channel](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413275381615562963)]
