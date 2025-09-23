@@ -42,7 +42,7 @@
 ### Resources
 - [[Backlog Ideas](https://claude.ai/chat/Backlog-Ideas)](Backlog-Ideas)
 - [[Team Resources](https://claude.ai/chat/Team-Resources)](Team-Resources)
-- [[Chingu Handbook References](https://claude.ai/chat/Chingu-Resources)](Chingu-Resources)
+- [[Chingu Handbook References](https://github.com/chingu-voyages/Handbook/blob/main/docs/guides/voyage/voyage.md)](Chingu-Resources)
 - [[PR Status Board Requirements Repository](https://github.com/chingu-voyages/voyage-project-pr-status)](https://github.com/chingu-voyages/voyage-project-pr-status)
 
 ## Team Working Agreement
