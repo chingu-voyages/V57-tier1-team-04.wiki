@@ -22,13 +22,11 @@
 - **Status:** Navigation design locked in for development
 
 ### Component Architecture ✅
-**Gursimran's Contributions:**
 - Created reusable Card component for PR display
 - Developed API component for data fetching
 - **Benefit:** Eliminates code duplication between OpenPRs.jsx and ClosedPRs.jsx files
 
 ### API Integration Progress ✅
-**Cat's Contributions:**
 - Verified API calls are functioning correctly
 - Began mapping required information for each PR card
 - **Focus:** Ensuring proper data flow to Open and Closed PR displays
