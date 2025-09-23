@@ -7,7 +7,6 @@
 - Abdullah *(present)*
 - Nikoo *(present)*
 - Cat *(present)*
-- Gursimran *(contributed via Discord comments throughout the week)*
 
 ## Sprint #2 Accomplishments
 
@@ -21,31 +20,17 @@
 - **Rationale:** Team reviewed different presentation options and agreed on current approach
 - **Status:** Navigation design locked in for development
 
-### Component Architecture ✅
-- Created reusable Card component for PR display
-- Developed API component for data fetching
-- **Benefit:** Eliminates code duplication between OpenPRs.jsx and ClosedPRs.jsx files
-
-### API Integration Progress ✅
-- Verified API calls are functioning correctly
-- Began mapping required information for each PR card
-- **Focus:** Ensuring proper data flow to Open and Closed PR displays
-
 ## Sprint #2 Goals Assessment
 - **Backlog Structure:** ✅ **Completed** - Team aligned on approach
-- **Technical Foundation:** ✅ **Completed** - Components created, API integration started
 - **Development Setup:** ✅ **In Progress** - Code structure established
 
 ## What Went Well 🟢
 - Strong collaboration despite one team member being remote
 - Effective use of Discord for async participation
-- Good architectural decisions (reusable components)
 - Clear prioritization through Must-Have/Nice-to-Have framework
 - Productive backlog alignment process
 
 ## Technical Achievements
-- **Component Reusability:** Card and API components reduce redundancy
-- **API Functionality:** Confirmed working API calls
 - **Data Mapping:** Progress on connecting API data to UI components
 - **Design Consistency:** Agreed navigation approach
 
