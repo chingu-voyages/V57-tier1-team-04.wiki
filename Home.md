@@ -34,7 +34,7 @@
 **Daily Standups:** Posted in Discord Daily Standup section
 
 ## Documentation
-- [[Sprint-1-Kickoff-2025-09-04](https://claude.ai/chat/Sprint-1-Kickoff-2025-09-04)](Sprint-1-Kickoff-2025-09-04)
+- [[Sprint-1-Kickoff-2025-09-04](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%901%E2%80%90Voyage%E2%80%90Kickoff%E2%80%902025%E2%80%9009%E2%80%9004)](Sprint-1-Kickoff-2025-09-04)
 - [[Sprint-2-Planning-2025-09-08](https://claude.ai/chat/Sprint-2-Planning-2025-09-08)](Sprint-2-Planning-2025-09-08)
 - [[Sprint-3-Planning-2025-09-15](https://claude.ai/chat/Sprint-3-Planning-2025-09-15)](Sprint-3-Planning-2025-09-15)
 - [[Sprint-4-Planning-2025-09-22](https://claude.ai/chat/Sprint-4-Planning-2025-09-22)](Sprint-4-Planning-2025-09-22)
