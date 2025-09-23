@@ -1,15 +1,15 @@
 # Team 04 - Chingu Voyage [Tier 1]
 
 ## Team Members
-- **Abdullah** - [@corduk-github] - Developer
+- **Abdullah** - [@corduka-github] - Developer
 - **Cat** - [@CatYoung018-github] - Developer  
-- **Nikoo** - [@NikooNasprooya-github] - Developer
+- **Nikoo** - [@NikooNasrpooya-github] - Developer
 - **Gursimran** - [@Gursimranb127-github] - Developer
 
 ## Project Overview
-**Project:** [Your project name/description]  
+**Project:** Merge Monitor  
 **Tier:** Tier 1 (Solo Project Conversion to Team Project)  
-**Timeline:** September 4, 2025 - [End Date]  
+**Timeline:** September 1, 2025 - October 10, 2025  
 **Team Commitment:** 15-20 hours per week per member
 
 ## Tech Stack
@@ -18,38 +18,32 @@
 - **Version Control:** Git (Chingu recommended workflow)
 - **Communication:** Discord
 
-## Current Sprint: Sprint 1 of 6
-**Sprint Dates:** September 4 - [End Date]  
-**Focus:** Project setup, team alignment, and initial backlog creation  
-**Next Meeting:** Monday, September 8, 2025 at 11:00 AM GMT-4 / 10:00 AM GMT-5
+## Current Sprint: Sprint 4 of 6
+**Sprint Dates:** September 22 - [End Date], 2025  
+**Focus:** Card enhancements (dates, data fields) and optional feature implementation  
+**Status:** Building on successful Sprint 3 API and component integration
 
 ## Quick Links
-- [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development?tab=readme-ov-file)]
-- [[Live Demo](https://)](link-when-available)
-- [[Project Management Board](https://github.com/orgs/chingu-voyages/projects/352)]
-- [[Discord Team Channel](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413187164573007974)]
+- [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)
+- [[Live Demo](https://claude.ai/chat/link-when-available)](link-when-available)
+- [[Project Management Board](https://github.com/orgs/chingu-voyages/projects/352)](https://github.com/orgs/chingu-voyages/projects/352)
+- [[Discord Team Channel](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413275381615562963)](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413275381615562963)
 
 ## Meeting Schedule
 **Regular Team Meetings:** Mondays at 11:00 AM GMT-4 / 10:00 AM GMT-5  
 **Daily Standups:** Posted in Discord Daily Standup section
 
 ## Documentation
-### Sprint Planning
-- [[Sprint 1 - Voyage Kickoff (Sept 4)](https://)](Sprint-1-Kickoff-Sept-4-2025)
-- [[Sprint 2 Planning (Sept 8)](https://)](Sprint-2-Planning-Sept-8-2025) *(upcoming)*
-
-### Meeting Notes
-- [[All Meeting Notes](https://)](Meeting-Notes)
-
-### [Sprint Reviews](https://)
-- [Sprint Reviews](Sprint-Reviews) *(coming soon)*
-
-### Retrospectives  
-- [[Sprint Retrospectives](https://)](Retrospectives) *(coming soon)*
+- [[Sprint-1-Kickoff-2025-09-04](https://claude.ai/chat/Sprint-1-Kickoff-2025-09-04)](Sprint-1-Kickoff-2025-09-04)
+- [[Sprint-2-Planning-2025-09-08](https://claude.ai/chat/Sprint-2-Planning-2025-09-08)](Sprint-2-Planning-2025-09-08)
+- [[Sprint-3-Planning-2025-09-15](https://claude.ai/chat/Sprint-3-Planning-2025-09-15)](Sprint-3-Planning-2025-09-15)
+- [[Sprint-4-Planning-2025-09-22](https://claude.ai/chat/Sprint-4-Planning-2025-09-22)](Sprint-4-Planning-2025-09-22)
 
 ### Resources
-- [[Chingu Handbook Voyage Section](https://github.com/chingu-voyages/Handbook/blob/main/docs/guides/voyage/voyage.md)](Chingu-Resources)
-- [(Chingu Git Workflow)](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md)] (Git Workflow)
+- [[Backlog Ideas](https://claude.ai/chat/Backlog-Ideas)](Backlog-Ideas)
+- [[Team Resources](https://claude.ai/chat/Team-Resources)](Team-Resources)
+- [[Chingu Handbook References](https://claude.ai/chat/Chingu-Resources)](Chingu-Resources)
+- [[PR Status Board Requirements Repository](https://github.com/chingu-voyages/voyage-project-pr-status)](https://github.com/chingu-voyages/voyage-project-pr-status)
 
 ## Team Working Agreement
 
@@ -60,24 +54,27 @@
 
 ### Development Process
 - **Workflow:** Chingu recommended Git workflow
-- **Code Reviews:** [Team reviews during daily meetings]
-- **Branch naming:** [To be defined in Sprint 2] 
-- **PR process:** [To be defined in Sprint 2]
+- **Code Reviews:** Team reviews during daily standups
+- **PR Process:** Team approval during standup → author merges to development branch
+- **Branch Naming:** No formal convention established (individual choice)
+- **Merge Target:** Development branch for all integrations
+- **Architecture:** Focus on reusable Card and API components
 
 ### Definition of Done
-**Project Level:** Meet all Chingu minimum requirements for voyage completion
+**Project Level:** Meet all Chingu minimum requirements for voyage completion  
 **Feature Level:** 
 - Code works on development branch
-- Reviewed by team during daily meetings
+- Reviewed by team during daily standups  
 - Meets story acceptance criteria
-- No breaking changes
+- Maintains clean, reusable component architecture
+- No breaking changes to existing functionality
 
 ## Voyage Progress
-**Completed Sprints:** 2 of 6  
-**Current Sprint:** Sprint 2 - Product Backlog & Technical Setup  
-**Overall Status:** 🟡 In Progress (backlog alignment needed)
+**Completed Sprints:** 3 of 6  
+**Current Sprint:** Sprint 4 - Card Enhancements & Optional Features  
+**Overall Status:** 🟢 On Track (successful API/component integration achieved)
 
 ---
 
-**Last Updated:** September 8, 2025  
-**Next Update:** After September 12
+**Last Updated:** September 23, 2025  
+**Next Update:** After Sprint 5 planning meeting
