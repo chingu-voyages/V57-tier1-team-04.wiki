@@ -37,6 +37,7 @@
 - [[Sprint-1-Kickoff-2025-09-04](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%901%E2%80%90Voyage%E2%80%90Kickoff%E2%80%902025%E2%80%9009%E2%80%9004)]
 - [[Sprint-1-Review-Retrospective-2025-09-05](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%901%E2%80%90Review%E2%80%90Retrospective%E2%80%902025%E2%80%9009%E2%80%9005)]
 - [[Sprint-2-Planning-2025-09-08](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%902%E2%80%90Planning%E2%80%902025%E2%80%9009%E2%80%9008)]
+- [[Sprint-2-Review-Retrospective-2025-09-12] (https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%902%E2%80%90Review%E2%80%90Retrospective%E2%80%9009%E2%80%9012%E2%80%902025)]
 - [[Sprint-3-Planning-2025-09-15](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%903%E2%80%90Planning%E2%80%902025%E2%80%9009%E2%80%9015)]
 - [[Sprint-4-Planning-2025-09-22](https://github.com/chingu-voyages/V57-tier1-team-04/wiki/Sprint%E2%80%904%E2%80%90Planning%E2%80%902025%E2%80%9009%E2%80%9022)]
 
