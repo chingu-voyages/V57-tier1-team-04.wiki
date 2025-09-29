@@ -1,7 +1,7 @@
 # Sprint #2 Review/Retrospective
 
 **Date:** Friday, September 12, 2025
-**Time:** 11:00 AM GMT-4 / 1:30 AM GMT-5
+**Time:** 11:00 AM GMT-5 / 10:90 AM GMT-4
 
 ## Attendees
 - Abdullah *(present)*
