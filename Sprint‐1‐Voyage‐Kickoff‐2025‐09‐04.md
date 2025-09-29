@@ -1,5 +1,5 @@
 **Date:** September 4, 2025  
-**Time:** 11:00 AM GMT-4 / 10:00 AM GMT-5
+**Time:** 11:00 AM GMT-5 / 10:00 AM GMT-4
 
 ## Attendees
 - Abdullah
