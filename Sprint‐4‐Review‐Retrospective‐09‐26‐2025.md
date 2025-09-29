@@ -1,13 +1,11 @@
 # Sprint #4 Review/Retrospective
 
 **Date:** Friday, September 26, 2025  
-**Time:** [Meeting Time]
+**Time:** 11:00 AM GMT-4 / 10:00 AM GMT-5
 
 ## Attendees
-- Abdullah *(present)*
-- Cat *(present)*
-- Nikoo *(absent)*
-- Gursimran *(absent)*
+- Abdullah 
+- Cat 
 
 ## Sprint #4 Accomplishments
 
