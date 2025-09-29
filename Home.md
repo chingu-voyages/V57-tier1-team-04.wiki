@@ -7,7 +7,7 @@
 - **Gursimran** - [@Gursimranb127-github] - Developer
 
 ## Project Overview
-**Project:** Merge Monitor  
+**Project:** Pull Request DashBoard 
 **Tier:** Tier 1 (Solo Project Conversion to Team Project)  
 **Timeline:** September 1, 2025 - October 10, 2025  
 **Team Commitment:** 15-20 hours per week per member
@@ -18,10 +18,10 @@
 - **Version Control:** Git (Chingu recommended workflow)
 - **Communication:** Discord
 
-## Current Sprint: Sprint 4 of 6
-**Sprint Dates:** September 22 - [End Date], 2025  
-**Focus:** Card enhancements (dates, data fields) and optional feature implementation  
-**Status:** Building on successful Sprint 3 API and component integration
+## Current Sprint: Sprint 5 of 6
+**Sprint Dates:** September 29 - October 3, 2025  
+**Focus:** Accessibility improvements, backend security implementation, and optional feature review
+**Status:**  ✅ All minimum requirements completed - focusing on polish and enhancements
 
 ## Quick Links
 - [[GitHub Repository](https://github.com/chingu-voyages/V57-tier1-team-04/tree/development)]
@@ -30,7 +30,7 @@
 - [[Discord Team Channel](https://discord.com/channels/330284646283608064/1411707728065204355/threads/1413275381615562963)]
 
 ## Meeting Schedule
-**Regular Team Meetings:** Mondays at 11:00 AM GMT-4 / 10:00 AM GMT-5  
+**Regular Team Meetings:** Mondays, Tuesdays, Thursdays, and Fridays at 11:00 AM GMT-4 / 10:00 AM GMT-5  & Wednesdays at 12:00 PM GMT-4/ 11 AM GMT-5
 **Daily Standups:** Posted in Discord Daily Standup section
 
 ## Documentation
@@ -62,7 +62,7 @@
 - **Architecture:** Focus on reusable Card and API components
 
 ### Definition of Done
-**Project Level:** Meet all Chingu minimum requirements for voyage completion  
+**Project Level:** Meet all Chingu minimum requirements for voyage completion✅ COMPLETED
 **Feature Level:** 
 - Code works on development branch
 - Reviewed by team during daily standups  
@@ -70,12 +70,26 @@
 - Maintains clean, reusable component architecture
 - No breaking changes to existing functionality
 
+## Completed Features
+
+✅ Card components with PR information display
+✅ API integration with GitHub
+✅ Light/Dark mode toggle
+✅ Functioning search bar
+✅ All Chingu minimum requirements met
+
+## Sprint 5 Focus Areas
+
+Accessibility improvements - Screen reader compatibility and ARIA labels
+Backend security - Secure API connection architecture
+Optional features - Review and prioritize remaining enhancements
+
 ## Voyage Progress
-**Completed Sprints:** 3 of 6  
-**Current Sprint:** Sprint 4 - Card Enhancements & Optional Features  
-**Overall Status:** 🟢 On Track (successful API/component integration achieved)
+**Completed Sprints:** 4 of 6  
+**Current Sprint:** Sprint 5 - Accessibility, Security & Polish  
+**Overall Status:** 🟢 Ahead of Schedule (minimum requirements completed)
 
 ---
 
-**Last Updated:** September 23, 2025  
-**Next Update:** After Sprint 5 planning meeting
+**Last Updated:** September 29, 2025  
+**Next Update:** After Sprint 6 planning meeting
